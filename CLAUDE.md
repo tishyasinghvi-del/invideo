@@ -29,11 +29,14 @@ The strongest shopping agent, serving everyone in the deal:
 - Recommended wedge: the **seller side (Handshake)**. Buyer agents are being built by Meta, Google and OpenAI; the seller side is open. Expand to the buyer side after it's proven.
 - Proof required before expanding: 10 real businesses live on Handshake, agents talking to them, at least one owner paying.
 - The two-week build brief is the "Handshake Builder Test" doc on claude.ai.
-- Customer conversations so far: **0**. Update this line as that changes.
+- Discovery interviews with shoppers: **25**. All 25 research purchases with an AI agent (ChatGPT, Claude, Muse, Instinct) before buying, and many have to tell the agent what to research.
+- Conversations with potential paying customers (agent builders, sellers): **0**. Update these lines as they change.
+- Thesis under test: a neutral database of post-purchase outcomes (delivery, returns, durability, keep rates) that agents report to and query, like CARFAX for everything people buy. Not adopted until the regret test passes: over half of the 25 interviewees' purchase regrets must come from outcome data, not web data.
 
 ### Decisions already made
 
 - Don't compete head-on with general assistants (Muse, Instinct, ChatGPT). Sell to and through them.
 - No paid rankings. Sellers can pay to be accurate and to make offers, never to be ranked higher.
-- US market first for the pilot.
+- Global product, US market first for the pilot. India is parked because its unit economics don't work yet.
+- Parked as drift: travel planning, energy and hardware, building a standalone private personal agent (Apple's territory).
 - Name: Tish.
